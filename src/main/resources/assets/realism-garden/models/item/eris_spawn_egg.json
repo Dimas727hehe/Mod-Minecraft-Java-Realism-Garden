@@ -1,0 +1,6 @@
+{
+    "parent": "minecraft:item/generated",
+    "textures": {
+        "layer0": "realism-garden:item/eris_spawn_egg"
+    }
+}

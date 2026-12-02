@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "skinnpc",
+  "version": "1.0.0",
+  "name": "Skin NPC",
+  "description": "Entity berbentuk model skin Minecraft dengan animasi jalan biasa.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.skinnpc.SkinNpcMod"],
+    "client": ["com.example.skinnpc.client.SkinNpcClient"]
+  },
+  "depends": {
+    "fabricloader": "*",
+    "fabric-api": "*"
+  }
+}
